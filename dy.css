@@ -321,15 +321,15 @@ body[data-page-alias="home"] #dm#dm#dm section[id$="151d"] a.dmButtonLink[href="
 body[data-page-alias="home"] #dm#dm#dm section[id$="151d"] a.dmButtonLink[href="#"] :is(.text,.text *){color:#18293b!important}
 /* 2. 綠色點綴 */
 #dm#dm#dm .dmRespRowsWrapper .dmNewParagraph h4{color:#5a8f6e!important}
-#dm#dm#dm #flex-header::before{background:linear-gradient(90deg,#9cc5a5 0%,#cfe3d2 50%,#9cc5a5 100%)!important;height:4px!important}
+#dm#dm#dm #flex-header::before{background:linear-gradient(90deg,#5a8f6e 0%,#cfe3d2 50%,#5a8f6e 100%)!important;height:4px!important}
 
 #dm#dm#dm .dmRespRowsWrapper .dmNewParagraph :is(h4,h4 *){color:#5a8f6e!important}
 body[data-page-alias] #dm#dm#dm section[id$="151d"] .dmNewParagraph :is(h4,h4 *),body[data-page-alias] #dm#dm#dm section[id$="0c0c"] .dmNewParagraph :is(h4,h4 *),body[data-page-alias="home"] #dm#dm#dm section[id$="49cc"] .dmNewParagraph :is(h4,h4 *),body[data-page-alias="services"] #dm#dm#dm section[id$="2ab8"] .dmNewParagraph :is(h4,h4 *){color:#d1ad80!important}
 body[data-page-alias="home"] #dm#dm#dm section[id$="151d"] .dmNewParagraph :is(h4,h4 *){color:#5a8f6e!important}
 
 /* 12-07b 淡綠、字型、頁首 */
-body[data-page-alias="home"] #dm#dm#dm#dm section[id$="49cc"]>.flex-element.grid>.flex-element.group{background:#e4eee5!important}
-body[data-page-alias="home"] #dm#dm#dm#dm section[id$="49cc"]>.flex-element.grid>.flex-element.group>.flex-element.group:not(:first-child){background:#fff!important;border-color:#c9ddcc!important}
+body[data-page-alias="home"] #dm#dm#dm#dm section[id$="49cc"]>.flex-element.grid>.flex-element.group{background:#efece5!important}
+body[data-page-alias="home"] #dm#dm#dm#dm section[id$="49cc"]>.flex-element.grid>.flex-element.group>.flex-element.group:not(:first-child){background:#fff!important;border-color:#d9d4c8!important}
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="49cc"] .dmNewParagraph :is(h1,h2,h3,h1 *,h2 *,h3 *,strong,strong *){color:#18293b!important}
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="49cc"] .dmNewParagraph :is(p,p *){color:#4f5862!important}
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="49cc"] .dmNewParagraph :is(h4,h4 *){color:#5a8f6e!important}
@@ -355,17 +355,17 @@ body[data-page-alias="home"] #dm#dm#dm section[id$="151d"] .dmNewParagraph :is(h
 }
 /* 12-07c */
 /* 1 電話鈕綠底 */
-#dm#dm#dm#dm #flex-header a.dmButtonLink{background:#e4eee5!important;border:1px solid #c9ddcc!important}
+#dm#dm#dm#dm #flex-header a.dmButtonLink{background:#efece5!important;border:1px solid #d9d4c8!important}
 #dm#dm#dm#dm #flex-header a.dmButtonLink .text{color:#18293b!important}
 #dm#dm#dm#dm #flex-header a.dmButtonLink:hover{background:#d6e6d8!important}
-@media(max-width:767px){#dm#dm#dm#dm #flex-header [id="1440420817"]{background:#e4eee5!important;border:1px solid #c9ddcc;border-radius:50%!important;width:40px!important;height:40px!important;padding:9px!important;box-sizing:border-box!important;display:flex!important;align-items:center;justify-content:center}
+@media(max-width:767px){#dm#dm#dm#dm #flex-header [id="1440420817"]{background:#efece5!important;border:1px solid #d9d4c8;border-radius:50%!important;width:40px!important;height:40px!important;padding:9px!important;box-sizing:border-box!important;display:flex!important;align-items:center;justify-content:center}
 #dm#dm#dm#dm #flex-header [id="1440420817"] :is(svg,svg *){fill:#18293b!important;color:#18293b!important;width:100%!important;height:100%!important}}
 /* 2 官方 LINE 按鈕 LINE 綠 */
 #dm#dm#dm#dm :is(a.dmButtonLink[id="4243986244"],a.dmButtonLink[id="1902952628"],section[id$="0c0c"] a.dmButtonLink){background:#06C755!important;background-image:none!important;border:1px solid #06C755!important}
 #dm#dm#dm#dm :is(a.dmButtonLink[id="4243986244"],a.dmButtonLink[id="1902952628"],section[id$="0c0c"] a.dmButtonLink):hover{background:#05b34c!important;border-color:#05b34c!important}
 #dm#dm#dm#dm :is(a.dmButtonLink[id="4243986244"],a.dmButtonLink[id="1902952628"],section[id$="0c0c"] a.dmButtonLink) :is(.text,.text *){color:#fff!important}
 /* 底部 CTA 淡綠 */
-body[data-page-alias] #dm#dm#dm#dm section[id$="0c0c"]>.flex-element.grid>.flex-element.group{background:#e4eee5!important;background-image:none!important}
+body[data-page-alias] #dm#dm#dm#dm section[id$="0c0c"]>.flex-element.grid>.flex-element.group{background:#efece5!important;background-image:none!important}
 body[data-page-alias] #dm#dm#dm#dm section[id$="0c0c"] .dmNewParagraph :is(h1,h2,h3,h1 *,h2 *,h3 *){color:#18293b!important}
 body[data-page-alias] #dm#dm#dm#dm section[id$="0c0c"] .dmNewParagraph :is(p,p *){color:#4f5862!important}
 body[data-page-alias] #dm#dm#dm#dm section[id$="0c0c"] .dmNewParagraph :is(h4,h4 *){color:#5a8f6e!important}
@@ -396,7 +396,7 @@ body[data-page-alias="home"] #dm#dm#dm#dm section[id$="4842"]>.flex-element.grid
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="4842"]>.flex-element.grid>.flex-element.group>.flex-element.group:not(:first-child)>.widget-wrapper:has(.dmNewParagraph){padding:20px!important}
 }
 /* 12-07d 法律服務：說明區塊淡綠、併入 LINE 按鈕 */
-body[data-page-alias="services"] #dm#dm#dm#dm section[id$="2ab8"]>.flex-element.grid>.flex-element.group{background:#e4eee5!important;background-image:none!important}
+body[data-page-alias="services"] #dm#dm#dm#dm section[id$="2ab8"]>.flex-element.grid>.flex-element.group{background:#efece5!important;background-image:none!important}
 body[data-page-alias="services"] #dm#dm#dm#dm section[id$="2ab8"] .dmNewParagraph :is(h1,h2,h3,h1 *,h2 *,h3 *){color:#18293b!important}
 body[data-page-alias="services"] #dm#dm#dm#dm section[id$="2ab8"] .dmNewParagraph :is(p,p *){color:#4f5862!important}
 body[data-page-alias="services"] #dm#dm#dm#dm section[id$="2ab8"] .dmNewParagraph :is(h4,h4 *){color:#5a8f6e!important}
@@ -421,7 +421,7 @@ body[data-page-alias="home"] #dm#dm#dm#dm section[id$="b75e"] a.dmButtonLink[id=
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="b75e"] .authorBar :is(span,span *){color:#5a8f6e!important}
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="b75e"] .dmNewParagraph ul li{border-left-color:#5a8f6e!important}
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="b75e"] .dmNewParagraph ul li a:hover *{color:#5a8f6e!important}
-body[data-page-alias="home"] #dm#dm#dm#dm section[id$="8da7"] .dmNewParagraph p:has(em){border-color:#9cc5a5!important;background:#f2f7f2!important}
+body[data-page-alias="home"] #dm#dm#dm#dm section[id$="8da7"] .dmNewParagraph p:has(em){border-color:#5a8f6e!important;background:#f2f7f2!important}
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="8da7"] .dmNewParagraph p em{color:#5a8f6e!important}
 /* 12-07f 再改綠 */
 body[data-page-alias="home"] #dm#dm#dm#dm section[id$="2ab8"] .dmNewParagraph ul li{border-left-color:#5a8f6e!important}
@@ -436,5 +436,5 @@ body[data-page-alias="lawyer"] #dm#dm#dm#dm section[id$="8aba"] [id="3db23a85"]{
 :is(body[data-page-alias="knowledge"],body[data-page-alias^="knowledge-"]) #dm#dm#dm#dm section[id$="8aba"] .postArticle a::after{color:#5a8f6e!important;border-color:#5a8f6e!important}
 :is(body[data-page-alias="knowledge"],body[data-page-alias^="knowledge-"]) #dm#dm#dm#dm section[id$="c917"] [id="8a79165d"]{border-left-color:#5a8f6e!important}
 /* 12-07f 聯絡預約：原生地圖 */
-body[data-page-alias="contact"] #dm#dm#dm#dm section[id$="8aba"] .widget-wrapper:has([id="1199002730"]){margin-top:18px!important;height:280px!important;min-height:280px!important;border:1px solid #c9ddcc!important;overflow:hidden!important}
+body[data-page-alias="contact"] #dm#dm#dm#dm section[id$="8aba"] .widget-wrapper:has([id="1199002730"]){margin-top:18px!important;height:280px!important;min-height:280px!important;border:1px solid #d9d4c8!important;overflow:hidden!important}
 body[data-page-alias="contact"] #dm#dm#dm#dm section[id$="8aba"] [id="1199002730"]{height:100%!important;min-height:280px!important;width:100%!important}
