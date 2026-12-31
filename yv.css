@@ -187,8 +187,8 @@ body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmN
 
 /* 首頁首屏：林律師簽名（字型示意，待本人簽名替換） */
 @keyframes yvSign{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-#site img.yv-sign{position:absolute!important;z-index:2;right:0;bottom:6%;left:auto;top:auto;width:clamp(170px,17vw,270px)!important;height:auto!important;max-width:none!important;pointer-events:none;filter:drop-shadow(0 1px 6px rgba(0,0,0,.45));animation:yvSign 1s 1.3s ease-out both}
-@media (max-width:767px){#site img.yv-sign{width:46%!important;right:16px;bottom:5%}}
+#site img.yv-sign{position:absolute!important;z-index:2;right:0;bottom:6%;left:auto;top:auto;width:clamp(153px,15.3vw,243px)!important;height:auto!important;max-width:none!important;pointer-events:none;filter:drop-shadow(0 1px 6px rgba(0,0,0,.45));animation:yvSign 1s 1.3s ease-out both}
+@media (max-width:767px){#site img.yv-sign{width:41%!important;right:16px;bottom:5%}}
 @media (prefers-reduced-motion:reduce){#site img.yv-sign{animation:none}}
 
 /* 法律服務卡片：圖示右側文字放大 30% */
