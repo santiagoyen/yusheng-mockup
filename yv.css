@@ -108,3 +108,7 @@ body[data-page-alias="about"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm section
 .yv-hero-ph::before{opacity:.92;animation:yvBand 1.9s .3s cubic-bezier(.6,0,.2,1) both}
 @media (max-width:767px){.yv-hero-ph::before{width:100%;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}}
 @media (prefers-reduced-motion:reduce){.yv-hero-ph img{animation:none}.yv-hero-ph::before{display:none}}
+
+/* 客戶回饋示範標示 */
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fb-n{margin:12px 0 0!important;font:400 17px/1.8 "Noto Sans TC",sans-serif!important;color:#59636d!important}
+.yv-fb-d{align-self:flex-start;padding:3px 10px;background:#fff;border:1px dashed #a8784a;font:500 14px/1.6 "Noto Sans TC",sans-serif;color:#8a5a2e}
