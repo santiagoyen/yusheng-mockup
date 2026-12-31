@@ -153,3 +153,18 @@ body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="197
 @media (max-width:1000px){#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:767px){.yv-faq,#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l{grid-template-columns:minmax(0,1fr)}.yv-fq-c{padding:22px 20px}}
 #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gone{display:none!important}
+
+/* 常見問題：按 + 展開 */
+.yv-faq{grid-template-columns:minmax(0,1fr);gap:12px}
+.yv-fq-c{padding:0}
+.yv-fq-c summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 28px;cursor:pointer;list-style:none}
+.yv-fq-c summary::-webkit-details-marker{display:none}
+.yv-fq-c summary:hover{background:#f6f3ec}
+.yv-fq-c summary:focus-visible{outline:3px solid #5a8f6e;outline-offset:2px}
+.yv-fq-i{flex:none;position:relative;width:22px;height:22px}
+.yv-fq-i::before,.yv-fq-i::after{content:"";position:absolute;left:0;top:10px;width:22px;height:2px;background:#5a8f6e;transition:transform .25s}
+.yv-fq-i::after{transform:rotate(90deg)}
+.yv-fq-c[open] .yv-fq-i::after{transform:rotate(0)}
+.yv-fq-b{padding:0 28px 28px}
+@media (max-width:767px){.yv-fq-c{padding:0}.yv-fq-c summary{padding:18px 20px;gap:16px}.yv-fq-b{padding:0 20px 22px}}
+@media (prefers-reduced-motion:reduce){.yv-fq-i::after{transition:none}}
