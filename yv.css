@@ -112,3 +112,16 @@ body[data-page-alias="about"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm section
 /* 客戶回饋示範標示 */
 #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fb-n{margin:12px 0 0!important;font:400 17px/1.8 "Noto Sans TC",sans-serif!important;color:#59636d!important}
 .yv-fb-d{align-self:flex-start;padding:3px 10px;background:#fff;border:1px dashed #a8784a;font:500 14px/1.6 "Noto Sans TC",sans-serif;color:#8a5a2e}
+
+/* 關於榆盛：延伸閱讀三張卡片 */
+.yv-rd{padding:clamp(56px,6vw,92px) 0}
+.yv-rd-h{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+#site a.yv-rd-all{font:500 17px/1.6 "Noto Sans TC",sans-serif;color:#18293b!important;text-decoration:none!important;border-bottom:2px solid #5a8f6e;padding-bottom:2px}
+.yv-rd-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 28px;margin-top:34px}
+#site a.yv-rd-c{display:flex;flex-direction:column;text-decoration:none!important;color:#18293b!important}
+.yv-rd-c img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;transition:opacity .2s}
+.yv-rd-k{margin-top:18px;font:600 15px/1.5 "Noto Sans TC",sans-serif;color:#5a8f6e}
+.yv-rd-t{margin-top:6px;font:700 20px/1.6 "Noto Sans TC",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.yv-rd-c:hover .yv-rd-t{color:#5a8f6e}.yv-rd-c:hover img{opacity:.88}
+#site a.yv-rd-c:focus-visible,#site a.yv-rd-all:focus-visible{outline:3px solid #5a8f6e;outline-offset:4px}
+@media (max-width:767px){.yv-rd-g{grid-template-columns:minmax(0,1fr)}}
