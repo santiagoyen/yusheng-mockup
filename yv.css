@@ -96,3 +96,6 @@ body[data-page-alias="about"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm section
 /* 首頁首屏：兩顆按鈕往下移 */
 .yv-hero .yv-btns{margin-top:68px}
 @media (max-width:767px){.yv-hero .yv-btns{margin-top:52px}}
+
+/* 首頁首屏副標 */
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-sub{margin:20px 0 0!important;font:500 clamp(20px,1.9vw,28px)/1.6 "Noto Sans TC",sans-serif!important;letter-spacing:.02em!important;color:#e6e4de!important}
