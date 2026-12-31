@@ -435,7 +435,7 @@ body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm [id="1551263081"] ul l
 </style>
 <style id="ysr-law-1231">
 /* 2026-12-31 首頁第二區塊：照片滿版靠左＋大字；底色沿用。原標題、介紹、標籤只隱藏，保留文字編號，既有修改紀錄才不會對錯位置 */
-body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1718441685"]>:not(.ysr-law){display:none!important}
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1718441685"]:has(>.ysr-law)>:not(.ysr-law){display:none!important}
 body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"]{padding:0!important}
 body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="7cf49bd9"]{max-width:none!important;width:100%!important;margin:0!important;padding:0!important}
 body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="5922642b"]{display:grid!important;grid-template-columns:46.5% minmax(0,1fr)!important;gap:0!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;align-items:stretch!important}
@@ -454,6 +454,29 @@ body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="5922642b"]{g
 body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm img[id="1716397373"]{height:auto!important;aspect-ratio:4/5!important}
 body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="a0811a4f"]{padding:44px 20px 52px!important;gap:32px!important}
 body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-law-p{margin-top:24px!important;font-size:17px!important}
+}
+</style>
+<style id="ysr-stg-1231">
+/* 首頁「理念」區塊下方：事情走到哪一步了？ */
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="fff549cc"]{display:block!important}
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg{width:min(1320px,calc(100% - 48px));margin:0 auto;padding:clamp(44px,5vw,72px) 0 clamp(48px,5.5vw,80px);box-sizing:border-box}
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-h{margin:0!important;font:900 clamp(28px,3.4vw,48px)/1.35 "Noto Sans TC",sans-serif!important;color:#18293b!important}
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-s{margin:12px 0 0!important;font:400 17px/1.8 "Noto Sans TC",sans-serif!important;color:#3d4a57!important}
+.ysr-stg-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px}
+.ysr-stg-b{appearance:none;border:0;border-top:6px solid #bccbc0;border-radius:0;background:transparent;padding:18px 12px 20px 0;min-height:72px;text-align:left;cursor:pointer;color:#56636f;font:700 clamp(17px,1.6vw,22px)/1.5 "Noto Sans TC",sans-serif}
+.ysr-stg-b[aria-pressed=true]{color:#18293b}
+.ysr-stg-b:hover{color:#3f6b50}
+.ysr-stg-b:focus-visible{outline:3px solid #18293b;outline-offset:2px}
+.ysr-stg[data-act="1"] .ysr-stg-b:nth-child(-n+1),.ysr-stg[data-act="2"] .ysr-stg-b:nth-child(-n+2),.ysr-stg[data-act="3"] .ysr-stg-b:nth-child(-n+3),.ysr-stg[data-act="4"] .ysr-stg-b{border-top-color:#5a8f6e}
+.ysr-stg-box{background:#e4eee5;margin-top:14px;padding:clamp(28px,4vw,60px)}
+.ysr-stg-p{display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);text-wrap:pretty;gap:20px 56px;align-items:center}
+.ysr-stg[data-act="1"] .ysr-stg-p[data-n="1"],.ysr-stg[data-act="2"] .ysr-stg-p[data-n="2"],.ysr-stg[data-act="3"] .ysr-stg-p[data-n="3"],.ysr-stg[data-act="4"] .ysr-stg-p[data-n="4"]{display:grid}
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-t{margin:0!important;font:900 clamp(34px,4.4vw,64px)/1.3 "Noto Sans TC",sans-serif!important;color:#18293b!important}
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-d{margin:0!important;font:400 18px/1.9 "Noto Sans TC",sans-serif!important;color:#18293b!important}
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-note{margin:14px 0 0!important;font:400 14px/1.7 "Noto Sans TC",sans-serif!important;color:#56636f!important}
+@media (max-width:767px){
+.ysr-stg-bar{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ysr-stg-p{grid-template-columns:minmax(0,1fr)}
 }
 </style>
 </head>
@@ -543,7 +566,7 @@ async function show(a){
   if(!PAGES.some(p=>p[0]===a))a='home';
   cur=a;$('pg').value=a;
   const m=await getMeta();
-  const html=await (await fetch('pages/'+a+'.html')).text();
+  const html=await (await fetch('pages/'+a+'.html',{cache:'no-cache'})).text();
   const b=document.body;const keepEdit=b.classList.contains('ysr-edit');
   b.id=m[a].id||'dmRoot';b.className=(m[a].class||'')+(keepEdit?' ysr-edit':'');
   b.setAttribute('data-page-alias',a);b.setAttribute('data-flex-site','');
@@ -799,6 +822,7 @@ function ysrCatInit(){if(document.body.getAttribute('data-page-alias')!=='knowle
 
 function ysrTopic(e){const li=e.target.closest&&e.target.closest('[id="1979062928"] li');if(!li)return;const ul=li.parentElement;const n=[...ul.children].indexOf(li)+1;const box=document.querySelector('[id="1979062928"] .ysr-topic-imgs');if(box&&n>0)box.setAttribute('data-act',String(n))}
 document.addEventListener('mouseover',ysrTopic);document.addEventListener('focusin',ysrTopic);
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.ysr-stg-b');if(!b)return;const w=b.closest('.ysr-stg');w.setAttribute('data-act',b.dataset.n);w.querySelectorAll('.ysr-stg-b').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))});
 load();$('cnt').textContent=items.length;route();
 }
 </script>
