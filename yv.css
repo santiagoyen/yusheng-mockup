@@ -73,3 +73,8 @@ body[data-page-alias="contact"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="3db
 #site a.yv-btn:hover,#dm#dm#dm#dm a.dmButtonLink:hover{filter:brightness(.93)}
 
 #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm section a.dmButtonLink,#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm section a.dmButtonLink .text{opacity:1!important}
+
+/* 法律服務：家事圖與其他四張同比例 */
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="ysrfam-1444163367"]{height:auto!important;max-height:none!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="ysrfam-1349088916"]{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:8/5!important;object-fit:cover!important;object-position:50% 70%!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-fig-plain{height:auto!important;max-height:none!important;aspect-ratio:auto!important}
