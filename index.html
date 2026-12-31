@@ -473,11 +473,16 @@ body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-s{margin
 .ysr-stg[data-act="1"] .ysr-stg-p[data-n="1"],.ysr-stg[data-act="2"] .ysr-stg-p[data-n="2"],.ysr-stg[data-act="3"] .ysr-stg-p[data-n="3"],.ysr-stg[data-act="4"] .ysr-stg-p[data-n="4"]{display:grid}
 body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-t{margin:0!important;font:900 clamp(34px,4.4vw,64px)/1.3 "Noto Sans TC",sans-serif!important;color:#18293b!important}
 body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-d{margin:0!important;font:400 18px/1.9 "Noto Sans TC",sans-serif!important;color:#18293b!important}
-body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-stg-note{margin:14px 0 0!important;font:400 14px/1.7 "Noto Sans TC",sans-serif!important;color:#56636f!important}
 @media (max-width:767px){
 .ysr-stg-bar{grid-template-columns:repeat(2,minmax(0,1fr))}
 .ysr-stg-p{grid-template-columns:minmax(0,1fr)}
 }
+.ysr-stg-b{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.ysr-stg-i{width:clamp(72px,7.6vw,112px);height:auto;display:block;margin-left:-8px;fill:none;stroke:#8b9a91;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s ease}
+.ysr-stg-i .w{fill:#fffdf9}.ysr-stg-i .f{fill:#e6ebe5;transition:fill .25s ease}
+.ysr-stg-b:hover .ysr-stg-i{stroke:#5a8f6e}
+.ysr-stg-b[aria-pressed=true] .ysr-stg-i{stroke:#3f6b50}.ysr-stg-b[aria-pressed=true] .ysr-stg-i .f{fill:#9cc5a5}
+@media (max-width:767px){.ysr-stg-b{gap:12px;padding-bottom:26px}}
 </style>
 <style id="ysr-about-1231">
 /* 關於榆盛：諮詢流程下方加閱讀區、Contact 加大字 */
