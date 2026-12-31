@@ -175,3 +175,12 @@ body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id=
 body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] .dmNewParagraph,body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] .dmNewParagraph :is(h2,p){text-align:center!important;max-width:none!important;width:auto!important;margin-left:auto!important;margin-right:auto!important}
 body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] .dmNewParagraph :is(h2,p){text-wrap:balance}
 body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] [id="5922642b"]{justify-content:center!important;align-items:center!important}
+
+/* 法律服務卡片：編號與標題放圖示右側，說明字級同「服務項目」 */
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph:has(>.ysr-svc-items){display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:20px}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph:has(>.ysr-svc-items)::before{grid-column:1;grid-row:1/3;align-self:center;margin:0!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph:has(>.ysr-svc-items)>*{grid-column:1/-1}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph:has(>.ysr-svc-items)>h5{grid-column:2;grid-row:1;align-self:end;margin:0 0 4px!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph:has(>.ysr-svc-items)>h3{grid-column:2;grid-row:2;align-self:start;margin:0!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph:has(>.ysr-svc-items)>p:first-of-type{margin:16px 0 0!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph:has(>.ysr-svc-items)>p:first-of-type,body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph:has(>.ysr-svc-items)>p:first-of-type *{font-size:15px!important;line-height:1.75!important}
