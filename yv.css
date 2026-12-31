@@ -204,3 +204,6 @@ body[data-page-alias="experience"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .d
 /* 延伸閱讀標題與「諮詢流程建議」同字級 */
 #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-rd .yv-sh{font-size:30px!important;line-height:1.3!important}
 @media (max-width:767px){#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-rd .yv-sh{font-size:25px!important}}
+
+/* 實務經驗：分類按鈕字級同卡片分類小標 */
+body[data-page-alias="experience"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1551263081"] ul li,body[data-page-alias="experience"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1551263081"] ul li *{font-size:17px!important}
