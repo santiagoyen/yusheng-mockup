@@ -138,3 +138,18 @@ body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="197
 @media (max-width:999px){body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="810fb75e"] .postTitle h3 a{word-break:normal}}
 #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm img[src$="st-court-talk.jpg"]{object-position:71% 50%!important}
 @media (min-width:1000px){body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"]>ul{overflow:hidden}body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"]>ul li a{padding-right:0!important}}
+
+/* 法律知識：常見問題 */
+.yv-faq{grid-column:1/-1;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.yv-fq-c{background:#fffdf9;border:1px solid #e6e0d5;padding:26px 28px}
+.yv-fq-c.w{grid-column:1/-1}
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-q{margin:0!important;font:700 20px/1.55 "Noto Sans TC",sans-serif!important;color:#18293b!important}
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-a{margin:8px 0 0!important;font:400 17px/1.85 "Noto Sans TC",sans-serif!important;color:#4a5661!important;text-wrap:pretty}
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l{list-style:none!important;margin:20px 0 0!important;padding:0!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 36px}
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l li{display:block!important;margin:0!important;padding:14px 0 0!important;border:0!important;border-top:2px solid #5a8f6e!important;background:none!important;list-style:none!important}
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l li::before{display:none!important}
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l strong{display:block;font:700 17px/1.6 "Noto Sans TC",sans-serif!important;color:#18293b!important}
+#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l span{display:block;margin-top:4px;font:400 16px/1.8 "Noto Sans TC",sans-serif!important;color:#4a5661!important}
+@media (max-width:1000px){#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:767px){.yv-faq,#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fq-l{grid-template-columns:minmax(0,1fr)}.yv-fq-c{padding:22px 20px}}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gone{display:none!important}
