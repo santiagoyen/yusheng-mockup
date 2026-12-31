@@ -2,8 +2,6 @@
 |---|---|---|
 | st-corporate.jpg | H&CO | https://unsplash.com/photos/ojul_XeqbP4 |
 | st-boardroom.jpg | Mateusz Zatorski | https://unsplash.com/photos/wN9oyogyjQc |
-| st-corridor.jpg | Kouji Tsuru | https://unsplash.com/photos/TNazrbkEs4A |
-| st-corridor2.jpg | Rebecca Campbell | https://unsplash.com/photos/2IX_qCZcpmI |
 | st-civil.jpg | Van Tay Media | https://unsplash.com/photos/TFFn3BYLc5s |
 | st-mediation.jpg | Michael Pointner | https://unsplash.com/photos/yH8jGAETtEY |
 | st-traffic.jpg | Kristina Knut | https://unsplash.com/photos/OGgCwHXr9sc |
@@ -19,3 +17,4 @@
 | st-succession.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
 | st-meeting.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
 | st-home.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
+| st-court-walk.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
