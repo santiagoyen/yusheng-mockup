@@ -17,4 +17,4 @@
 | st-succession.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
 | st-meeting.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
 | st-home.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
-| st-court-talk.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
+| st-court-lin.jpg | AI 生成（Gemini） | 2026-12-31，人物為虛構 |
