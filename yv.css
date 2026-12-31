@@ -92,3 +92,7 @@ body[data-page-alias="about"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm section
 .yv-ab-p .yv-btns{margin-top:auto;padding-top:24px}
 }
 @media (max-width:767px){.yv-br{display:none}}
+
+/* 首頁首屏：兩顆按鈕往下移 */
+.yv-hero .yv-btns{margin-top:68px}
+@media (max-width:767px){.yv-hero .yv-btns{margin-top:52px}}
