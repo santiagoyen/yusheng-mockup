@@ -168,3 +168,10 @@ body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="197
 .yv-fq-b{padding:0 28px 28px}
 @media (max-width:767px){.yv-fq-c{padding:0}.yv-fq-c summary{padding:18px 20px;gap:16px}.yv-fq-b{padding:0 20px 22px}}
 @media (prefers-reduced-motion:reduce){.yv-fq-i::after{transition:none}}
+
+/* 法律服務頁尾行動區置中 */
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] [id="a0811a4f"]{display:flex!important;flex-flow:row wrap!important;justify-content:center!important;align-items:center!important;width:100%!important;max-width:none!important;margin:0 auto!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] [id="085f6433"]{flex:0 0 100%!important;width:100%!important;max-width:none!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] .dmNewParagraph,body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] .dmNewParagraph :is(h2,p){text-align:center!important;max-width:none!important;width:auto!important;margin-left:auto!important;margin-right:auto!important}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] .dmNewParagraph :is(h2,p){text-wrap:balance}
+body[data-page-alias="services"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="e3e22ab8"] [id="5922642b"]{justify-content:center!important;align-items:center!important}
