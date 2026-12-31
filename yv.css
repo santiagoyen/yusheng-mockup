@@ -207,3 +207,9 @@ body[data-page-alias="experience"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .d
 
 /* 實務經驗：分類按鈕字級同卡片分類小標 */
 body[data-page-alias="experience"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1551263081"] ul li,body[data-page-alias="experience"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1551263081"] ul li *{font-size:17px!important}
+
+/* 法律知識、法律服務：分類按鈕字級同實務經驗；文章分類標籤同「閱讀文章」 */
+:is(body[data-page-alias^="knowledge"],body[data-page-alias="services"]) #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="907987145"] ul li,:is(body[data-page-alias^="knowledge"],body[data-page-alias="services"]) #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="907987145"] ul li *{font-size:17px!important}
+body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .authorBar[data-ysr-cat]::before{font-size:14px!important;line-height:24px!important;padding:0 9px!important;margin-right:10px!important}
+body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .authorBar span{font-size:13px!important}
+body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .postTitle h3{text-wrap:balance}body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .postTitle h3 a{text-wrap:balance;display:inline-block}
