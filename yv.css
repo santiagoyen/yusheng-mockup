@@ -282,3 +282,18 @@ body[data-page-alias="contact"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm
 .yv-fb-c{margin:0!important}
 .yv-fb-c .yv-fb-w{margin-top:auto!important}
 @media (max-width:1000px){.yv-fb-g{grid-template-columns:minmax(0,1fr)}}
+
+/* 客戶回饋：評論列表式 */
+.yv-gr{margin-top:34px}
+.yv-gr-h{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid #ddd7ca}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gr-n{margin:0!important;font:700 21px/1.5 "Noto Sans TC",sans-serif!important;color:#18293b!important}
+.yv-gr-r{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px;font:400 16px/1.6 "Noto Sans TC",sans-serif;color:#59636d}
+.yv-gr-s{width:110px;height:20px;color:#8a929a;display:block;flex:none}
+.yv-gr-b{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:1px solid #18293b;font:600 16px/1.3 "Noto Sans TC",sans-serif;color:#18293b}
+.yv-gr-c{display:grid;grid-template-columns:52px minmax(0,1fr);gap:20px;padding:30px 0;border-bottom:1px solid #ddd7ca}
+.yv-gr-a{width:52px;height:52px;border-radius:50%;background:#18293b;color:#fff;display:grid;place-items:center;font:600 20px/1 "Noto Sans TC",sans-serif}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gr-w{margin:0 0 8px!important;display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap;font:400 16px/1.6 "Noto Sans TC",sans-serif!important;color:#59636d!important}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gr-w strong{font:700 18px/1.6 "Noto Sans TC",sans-serif!important;color:#18293b!important}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gr-w em{font:500 14px/1.6 "Noto Sans TC",sans-serif!important;font-style:normal!important;padding:1px 10px;border:1px dashed #8a929a;color:#4a5661!important}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gr-q{margin:12px 0 0!important;max-width:900px;font:400 17px/1.9 "Noto Sans TC",sans-serif!important;color:#3d4a57!important}
+@media (max-width:767px){.yv-gr-c{grid-template-columns:40px minmax(0,1fr);gap:14px;padding:24px 0}.yv-gr-a{width:40px;height:40px;font-size:16px}}
