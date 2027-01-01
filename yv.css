@@ -111,7 +111,7 @@ body[data-page-alias="about"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm section
 
 /* 客戶回饋示範標示 */
 #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-fb-n{margin:12px 0 0!important;font:400 17px/1.8 "Noto Sans TC",sans-serif!important;color:#59636d!important}
-.yv-fb-d{align-self:flex-start;padding:3px 10px;background:#fff;border:1px dashed #a8784a;font:500 14px/1.6 "Noto Sans TC",sans-serif;color:#8a5a2e}
+.yv-fb-d{align-self:flex-start;padding:3px 10px;background:#fff;border:1px dashed #8a929a;font:500 14px/1.6 "Noto Sans TC",sans-serif;color:#4a5661}
 
 /* 關於榆盛：延伸閱讀三張卡片 */
 .yv-rd{padding:clamp(56px,6vw,92px) 0}
@@ -272,3 +272,13 @@ body[data-page-alias="home"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm
 body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .authorBar,body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .authorBar *,body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .authorBar[data-ysr-cat]::before,body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .postTitle h3,body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .postTitle h3 a{color:#18293b!important;opacity:1!important}
 body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .postTitle h3 a:hover{color:#5a8f6e!important}
 body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .readMore,body[data-page-alias="knowledge"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .readMore *{opacity:1!important;color:#5a8f6e!important}
+
+/* 咖啡色收斂：一主色（綠）＋中性色（丈青、灰、米） */
+body[data-page-alias="contact"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph>p:has(>em){background:#efece5!important;border:0!important;border-left:3px solid #5a8f6e!important;text-align:left!important}
+body[data-page-alias="contact"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .dmNewParagraph>p>em{color:#4a5661!important}
+
+/* 客戶回饋：三則並排等高 */
+.yv-fb-g{columns:auto!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.yv-fb-c{margin:0!important}
+.yv-fb-c .yv-fb-w{margin-top:auto!important}
+@media (max-width:1000px){.yv-fb-g{grid-template-columns:minmax(0,1fr)}}
