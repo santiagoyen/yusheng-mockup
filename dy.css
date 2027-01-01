@@ -170,7 +170,7 @@ body[data-page-alias="services"] #dm#dm#dm section[id$="2ab8"] .dmNewParagraph :
 body[data-page-alias="services"] #dm#dm#dm section[id$="2ab8"] .dmNewParagraph :is(p,p *){color:#e5e0d9!important;font-size:17px!important;max-width:690px}
 body[data-page-alias="services"] #dm#dm#dm section[id$="2ab8"]>.flex-element.grid>.flex-element.group>.flex-element.group>.widget-wrapper:has(>a.dmButtonLink){margin-top:20px!important}
 body[data-page-alias="about"] #dm#dm#dm section[id$="8aba"]>.flex-element.grid>.flex-element.group>.flex-element.group .dmNewParagraph :is(h5,h5 *){font:700 14px/34px Arial,sans-serif!important;color:#fff!important;letter-spacing:0!important}
-body[data-page-alias="about"] #dm#dm#dm section[id$="8aba"]>.flex-element.grid>.flex-element.group>.flex-element.group .dmNewParagraph h5{width:34px;height:34px;border-radius:50%;background:#18293b;text-align:center!important;margin:0 0 12px!important}
+body[data-page-alias="about"] #dm#dm#dm section[id$="8aba"]>.flex-element.grid>.flex-element.group>.flex-element.group .dmNewParagraph h5{width:34px;height:34px;border-radius:50%;background:#5a8f6e;text-align:center!important;margin:0 0 12px!important}
 body[data-page-alias="about"] #dm#dm#dm section[id$="2ab8"] .dmNewParagraph p:has(strong){display:flex;gap:14px;align-items:baseline}
 body[data-page-alias="about"] #dm#dm#dm section[id$="2ab8"] .dmNewParagraph p strong{flex:0 0 72px;font-size:13px!important;color:#5a8f6e!important}
 body[data-page-alias="lawyer"] #dm#dm#dm section[id$="8aba"]>.flex-element.grid>.flex-element.group>.flex-element.group:not(:last-child) .dmNewParagraph h2{margin-bottom:20px!important;font-size:26px!important}
