@@ -297,3 +297,9 @@ body[data-page-alias="contact"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm
 #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gr-w em{font:500 14px/1.6 "Noto Sans TC",sans-serif!important;font-style:normal!important;padding:1px 10px;border:1px dashed #8a929a;color:#4a5661!important}
 #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .yv-gr-q{margin:12px 0 0!important;max-width:900px;font:400 17px/1.9 "Noto Sans TC",sans-serif!important;color:#3d4a57!important}
 @media (max-width:767px){.yv-gr-c{grid-template-columns:40px minmax(0,1fr);gap:14px;padding:24px 0}.yv-gr-a{width:40px;height:40px;font-size:16px}}
+
+/* 顧客好評：貼近 Google 評論樣式 */
+.yv-gr-s{color:#e0982f}
+.yv-gr-r b{font:700 20px/1.4 "Noto Sans TC",sans-serif;color:#18293b}
+.yv-gr-c{padding:24px 0}
+.yv-gr-a.a2,.yv-gr-a.a5{background:#5a8f6e}.yv-gr-a.a3{background:#59636d}
