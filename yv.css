@@ -325,3 +325,16 @@ body[data-page-alias="contact"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm
 .yv-gc-d i{width:8px;height:8px;border-radius:50%;background:#cfcabd}.yv-gc-d i.on{background:#5a8f6e}.yv-gc-d i.off{display:none}
 @media (max-width:1100px){.yv-gc-t{grid-auto-columns:calc((100% - 18px)/2)}}
 @media (max-width:767px){.yv-gc-t{grid-auto-columns:88%;gap:14px}.yv-gc-n{display:none}}
+
+/* 首頁兩排分類（服務項目／依問題類型瀏覽）：統一黑體、同大小 */
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="074191b8"]>.flex-element.group:not([id="11c5df49"]) .dmNewParagraph>h3,#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="074191b8"]>.flex-element.group:not([id="11c5df49"]) .dmNewParagraph>h3 *,#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif!important;font-size:22px!important;font-weight:700!important;letter-spacing:0!important;line-height:1.4!important}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="074191b8"]>.flex-element.group:not([id="11c5df49"]) .dmNewParagraph::before,#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a::before{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif!important;font-size:18px!important;font-weight:700!important;letter-spacing:0!important}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [data-ysk="t35"]{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif!important;letter-spacing:0!important}
+@media (max-width:767px){#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="074191b8"]>.flex-element.group:not([id="11c5df49"]) .dmNewParagraph>h3,#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="074191b8"]>.flex-element.group:not([id="11c5df49"]) .dmNewParagraph>h3 *,#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-size:20px!important}}
+
+/* 該區塊整體放大 1.3 倍，字級除回來，畫面上才會跟服務項目同大 */
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-size:calc(22px/1.3)!important}
+#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a::before{font-size:calc(18px/1.3)!important}
+@media (max-width:767px){#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-size:calc(20px/1.3)!important}}
+@media (max-width:999px){#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-size:calc(22px/1.12)!important}#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a::before{font-size:calc(18px/1.12)!important}}
+@media (max-width:767px){#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-size:calc(20px/1.12)!important}}
