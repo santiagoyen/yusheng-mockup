@@ -338,3 +338,6 @@ body[data-page-alias="contact"] #site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm
 @media (max-width:767px){#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-size:calc(20px/1.3)!important}}
 @media (max-width:999px){#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-size:calc(22px/1.12)!important}#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a::before{font-size:calc(18px/1.12)!important}}
 @media (max-width:767px){#site #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{font-size:calc(20px/1.12)!important}}
+/* 依問題類型瀏覽：編號欄縮窄，英文不被切 */
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li a{grid-template-columns:30px 1fr 0!important;column-gap:10px!important;padding-left:8px!important;padding-right:0!important}
+body[data-page-alias="home"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm [id="1979062928"] ul li::after{padding-left:0!important;margin-left:48px!important;left:auto!important}
