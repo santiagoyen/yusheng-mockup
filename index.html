@@ -495,7 +495,7 @@ body[data-page-alias="about"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-read-h{marg
 body[data-page-alias="about"] #dm#dm#dm#dm#dm#dm#dm#dm#dm#dm#dm .ysr-ctl{margin:14px 0 26px!important;font:900 clamp(36px,4.4vw,62px)/1.3 "Noto Sans TC",sans-serif!important;color:#18293b!important;text-align:center!important}
 @media (max-width:767px){.ysr-read-in{grid-template-columns:minmax(0,1fr)}}
 </style>
-<link rel="stylesheet" href="yv.css?v=45">
+<link rel="stylesheet" href="yv.css?v=46">
 </head>
 <body>
 <div id="site"><div class="snap-ph">載入中…</div></div>
@@ -848,6 +848,15 @@ load();$('cnt').textContent=items.length;route();
 document.addEventListener('click',e=>{if(document.body.classList.contains('ysr-edit')&&e.target.closest&&e.target.closest('.yv-fq-c summary'))e.preventDefault()});
 document.addEventListener('keyup',e=>{if(e.key===' '&&document.body.classList.contains('ysr-edit')&&e.target.closest&&e.target.closest('.yv-fq-c summary'))e.preventDefault()});
 new MutationObserver(()=>{if(document.body.classList.contains('ysr-edit'))document.querySelectorAll('.yv-fq-c:not([open])').forEach(d=>{d.open=true})}).observe(document.getElementById('site'),{childList:true});
+</script>
+<script>
+/* 顧客好評：左右滑動 */
+(()=>{const st=c=>{const t=c.querySelector('.yv-gc-t'),a=t.children,w=a[1]?a[1].offsetLeft-a[0].offsetLeft:1,mx=t.scrollWidth-t.clientWidth,n=Math.max(1,Math.round(mx/w)+1),i=mx-t.scrollLeft<4?n-1:Math.min(n-1,Math.round(t.scrollLeft/w));return{t,w,mx,n,i}};
+const up=c=>{const s=st(c);c.querySelectorAll('.yv-gc-d i').forEach((d,k)=>{d.className=k>=s.n?'off':k==s.i?'on':''});c.querySelector('.p').disabled=s.t.scrollLeft<4;c.querySelector('.x').disabled=s.mx-s.t.scrollLeft<4};
+const all=()=>document.querySelectorAll('[data-gc]').forEach(up);
+document.addEventListener('scroll',e=>{const c=e.target.closest&&e.target.closest('[data-gc]');if(c)up(c)},true);
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.yv-gc-n');if(!b)return;e.preventDefault();const s=st(b.closest('[data-gc]'));s.t.scrollBy({left:(b.classList.contains('p')?-1:1)*s.w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+addEventListener('resize',all);new MutationObserver(()=>setTimeout(all,60)).observe(document.getElementById('site'),{childList:true});setTimeout(all,1200)})();
 </script>
 </body>
 </html>
